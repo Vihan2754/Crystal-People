@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-xl: var(--radius);
+  --radius-lg: calc(var(--radius) - 2px);
+  --radius-md: calc(var(--radius) - 4px);
+}
+
+:root {
+  --radius: 1rem;
+  --background: oklch(0.975 0.008 250);
+  --foreground: oklch(0.22 0.035 260);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.035 260);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.035 260);
+  --primary: oklch(0.49 0.2 257);
+  --primary-foreground: oklch(0.99 0.005 250);
+  --secondary: oklch(0.95 0.025 252);
+  --secondary-foreground: oklch(0.32 0.08 255);
+  --muted: oklch(0.96 0.008 250);
+  --muted-foreground: oklch(0.53 0.035 258);
+  --accent: oklch(0.95 0.025 252);
+  --accent-foreground: oklch(0.32 0.08 255);
+  --destructive: oklch(0.58 0.22 25);
+  --destructive-foreground: oklch(0.99 0.005 25);
+  --border: oklch(0.91 0.016 252);
+  --input: oklch(0.89 0.02 252);
+  --ring: oklch(0.61 0.16 257);
+}
+
+* {
+  @apply border-border;
+}
+
+html {
+  @apply scroll-smooth;
+}
+
+body {
+  @apply min-h-screen bg-background font-sans text-foreground antialiased;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  @apply bg-primary/15 text-foreground;
+}
